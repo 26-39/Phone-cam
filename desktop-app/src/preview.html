@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Visibly PhoneCam — Phase 1 Preview</title>
+  <style>
+    body { font-family: sans-serif; background: #111; color: #eee; margin: 0; padding: 16px; }
+    video { width: 100%; max-width: 800px; background: #000; border-radius: 8px; }
+    input, button { font-size: 14px; padding: 6px 10px; margin-right: 8px; }
+    #status { margin-top: 12px; color: #9ad; }
+  </style>
+</head>
+<body>
+  <h2>Visibly PhoneCam — Phase 1</h2>
+  <p>Enter the 8-character pairing code shown on the phone's app screen, then Connect.</p>
+  <input id="pairingCode" type="text" placeholder="Pairing code" maxlength="8" />
+  <button id="connectBtn">Connect</button>
+  <button id="switchBtn">Switch camera (front/rear)</button>
+  <div id="status">Idle</div>
+  <video id="preview" autoplay playsinline></video>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

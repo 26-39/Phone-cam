@@ -1,0 +1,13 @@
+{
+  "name": "visibly-phonecam-desktop",
+  "version": "0.1.0-phase1",
+  "description": "Phase 1: discover phone via mDNS, connect, show the WebRTC video preview.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^31.0.0",
+    "bonjour-service": "^1.2.1"
+  }
+}
